@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "Your frozen waffle needed 3 cycles, so the toast beside it went black — "
-    "that $6 you saved on a second lever is smoking."
+    "I heard you promise pancakes if the toast came out black again. "
+    "I turned down 50 cents. At 7:03 the twins made it a dollar."
 )
 
 
